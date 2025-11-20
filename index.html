@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta name="description" content="Official Dark Visa Mart shop selling American VISA virtual cards ($1000, $1500) and PayPal prepaid cards. Secure crypto payments. Shop the Most Popular virtual cards with huge discounts.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Visa Mart | Virtual Cards</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        .welcome-popup {
+            display: none; /* يتم إظهاره بواسطة JavaScript */
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.85); /* خلفية سوداء شفافة */
+            padding-top: 50px;
+            backdrop-filter: blur(5px);
+        }
+
+        .popup-content {
+            background-color: #1a1a1a;
+            color: #fff;
+            margin: 10% auto;
+            padding: 30px;
+            border: 2px solid #ff0077; /* إطار أحمر/وردي */
+            width: 80%;
+            max-width: 500px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 0, 119, 0.5);
+        }
+
+        .popup-content h3 {
+            color: #00bcd4; /* لون العنوان */
+            margin-top: 0;
+            font-size: 1.5em;
+        }
+
+        .popup-content p {
+            font-size: 1.1em;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .close-popup {
+            background-color: #ff0077;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin-top: 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .close-popup:hover {
+            background-color: #e6006e;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="welcomePopup" class="welcome-popup">
+        <div class="popup-content">
+            <h3>💠 Welcome Customer!</h3>
+            <p>Hello everyone, please send a screenshot of your purchase after completing the payment correctly, including the time and date.</p>
+            <p style="color: #00bcd4; font-weight: bold;">If you have any payment issues, please contact us via Telegram.</p>
+            <button class="close-popup" onclick="document.getElementById('welcomePopup').style.display='none'">CLOSE</button>
+        </div>
+    </div>
+    <header class="header">
+        <div class="logo">
+            <img src="https://i.postimg.cc/rsHjFv3y/IMG-20251120-054319-096.jpg" alt="Dark Visa Mart Logo" style="height: 80px; width: auto;">
+        </div>
+        <nav>
+            <a href="#">PayPal Cards</a>
+            <a href="#">Bank Cards</a>
+        </nav>
+    </header>
+
+    <section class="hero-text">
+        <h1>ACCESS THE UNSEEN. POWER YOUR DIGITAL LIFE.</h1>
+        <p>Prestige Virtual VISA & Prepaid Cards for verified transactions.</p>
+        <p>Instant delivery, robust balance, and secure payments via Crypto (USDT).</p>
+    </section>
+
+    <section class="compatibility-icons">
+        <div class="icon-title">
+            <span>COMPATIBLE WITH MAJOR PLATFORMS:</span>
+        </div>
+        <div class="icons-container">
+            <div class="icon-item">
+                <img src="https://i.postimg.cc/qM7zxNY8/dd763509c0c4873b142cb9a86768eaa4.jpg" alt="TikTok">
+                <span>TIK TOK</span>
+            </div>
+            <div class="icon-item">
+                <img src="https://i.postimg.cc/9fPmh2Sg/140720b0ce50f01415cf581989109513.jpg" alt="PayPal">
+                <span>PAYPAL</span>
+            </div>
+            <div class="icon-item">
+                <img src="https://i.postimg.cc/ZYsTZV7x/5e13720e88a623d3edbf3274557e87a2.jpg" alt="Play Store">
+                <span>PLAY STORE</span>
+            </div>
+            <div class="icon-item">
+                <img src="https://i.postimg.cc/0NCs4fKy/fd4a107ea759d537b5423f1dc2178091.jpg" alt="PUBG MOBILE">
+                <span>PUBG MOBILE</span>
+            </div>
+            <div class="icon-item">
+                <img src="https://i.postimg.cc/Qx5xbcmT/facfa6dfb721071e58fc0684d3e7fee8.jpg" alt="Amazon">
+                <span>AMAZON</span>
+            </div>
+        </div>
+    </section>
+    
+    <main class="products-section">
+        
+        <div class="product-card">
+            <div class="card-image">
+                <img src="https://i.postimg.cc/d0jyS2tz/product-visa-jpg.jpg" alt="American Visa 1500$"> 
+            </div>
+            
+            <div class="card-details">
+                <h2 class="card-title">American (VISA) $1500</h2>
+                <ul>
+                    <li>**Balance:** $1,500 (Non-Renewable)</li>
+                    <li>**Card Type:** Visa Platinum</li>
+                    <li>**Expiry Date:** 09/2027</li>
+                    <li>**Includes:** Full Info + CVV</li>
+                    <li>No OTP required - No Verification Needed</li>
+                    <li>**Compatible with:** TikTok, Meta, Amazon, PayPal</li>
+                </ul>
+                <p class="price">$250</p>
+                <button class="buy-button" onclick="openPaymentModal(1500, 250)">BUY NOW</button>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <div class="badge">Huge Deal!</div>
+
+            <div class="card-image">
+                <img src="https://i.postimg.cc/BbDW3c7z/IMG-20251120-055626-970.jpg" alt="American Visa 2000$"> 
+            </div>
+            
+            <div class="card-details">
+                <h2 class="card-title">American (VISA) $2000</h2>
+                <ul>
+                    <li>**Balance:** $2,000 (Non-Renewable)</li>
+                    <li>**Card Type:** Visa Platinum</li>
+                    <li>**Expiry Date:** 12/2027</li>
+                    <li>**Includes:** Full Info + CVV</li>
+                    <li>No OTP required - No Verification Needed</li>
+                    <li>**Compatible with:** TikTok, Meta, Amazon, PayPal</li>
+                </ul>
+                <p class="price" style="color: #FF0077; font-size: 1.5em; text-align: center; font-weight: bold;">$200</p>
+                <button class="buy-button" onclick="openPaymentModal(2000, 200)">BUY NOW</button>
+            </div>
+        </div>
+
+        <div class="product-card most-common">
+            <div class="badge">Most Popular</div>
+
+            <div class="card-image">
+                <img src="https://i.postimg.cc/D0k8c69f/IMG-20251120-050139-058.jpg" alt="American Visa 1000$"> 
+            </div>
+            
+            <div class="card-details">
+                <h2 class="card-title">American (VISA) $1000</h2>
+                <ul>
+                    <li>**Balance:** $1,000 (Non-Renewable)</li>
+                    <li>**Card Type:** Visa Gold</li>
+                    <li>**Expiry Date:** 06/2027</li>
+                    <li>**Includes:** Full Info + CVV</li>
+                    <li>No OTP required - No Verification Needed</li>
+                    <li>**Compatible with:** TikTok, Meta, Amazon, PayPal</li>
+                </ul>
+                <p class="price">
+                    <span class="old-price">$120</span>
+                    $100
+                </p>
+                <button class="buy-button" onclick="openPaymentModal(1000, 100)">BUY NOW</button>
+            </div>
+        </div>
+        
+        <div class="product-card">
+            <div class="card-image">
+                <img src="https://i.postimg.cc/25HZDngX/IMG-20251120-053339-000.jpg" alt="PayPal Prepaid Card $700"> 
+            </div>
+            
+            <div class="card-details">
+                <h2 class="card-title">PayPal Prepaid Card $700</h2>
+                <ul>
+                    <li>**Balance:** $700 (Non-Renewable)</li>
+                    <li>**Card Type:** PayPal Prepaid</li>
+                    <li>**Expiry Date:** 05/2026</li>
+                    <li>**Includes:** Full Info + PIN</li>
+                    <li>No OTP required - No Verification Needed</li>
+                    <li>**Compatible with:** PayPal, eBay, Play Store, Amazon</li>
+                </ul>
+                <p class="price" style="color: #FF0077; font-size: 1.5em; text-align: center; font-weight: bold;">$60</p>
+                <button class="buy-button" onclick="openPaymentModal(700, 60)">BUY NOW</button>
+            </div>
+        </div>
+
+    </main>
+
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="document.getElementById('payment-modal').style.display='none'">&times;</span>
+            <h2 id="modal-title">Crypto Payment</h2>
+            <p id="modal-price-text"></p>
+            <img src="https://i.postimg.cc/65Y2Rrpd/images-(7)-(4).png" alt="Payment Logo" class="qr-code">
+            <form>
+                <label for="address">Crypto Address (USDT-Trc20):</label>
+                <input type="text" id="address" value="TMvhsPc9tFEmJ2X52q3GGSbA4ugyjVnhsL" readonly>
+
+                <label for="telegram_username">Email Address or Telegram Username:</label>
+                <input type="text" id="telegram_username" required>
+
+                <label for="screenshot">Upload Transaction Screenshot:</label>
+                <input type="file" id="screenshot">
+
+                <div class="form-actions">
+                    <button type="submit" class="submit-button">SUBMIT</button>
+                    <button type="button" class="cancel-button" onclick="document.getElementById('payment-modal').style.display='none'">CANCEL</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <a href="https://t.me/your_telegram_username" target="_blank" class="floating-telegram-button">
+        <i class="fab fa-telegram-plane"></i> CONTACT US
+    </a>
+
+    <script>
+        // الكود الخاص بالرسالة المنبثقة الترحيبية
+        document.addEventListener('DOMContentLoaded', (event) => {
+            document.getElementById('welcomePopup').style.display = 'block';
+        });
+
+        // الكود الخاص بنافذة الدفع (Payment Modal)
+        var modal = document.getElementById("payment-modal");
+        var priceText = document.getElementById("modal-price-text");
+
+        function openPaymentModal(cardValue, price) {
+            priceText.innerHTML = `($${price}) USD ($${cardValue} Product):`;
+            modal.style.display = "block";
+        }
+
+        var span = document.getElementsByClassName("close-button")[0];
+        span.onclick = function() {
+            modal.style.display = "none";
+        }
+
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+</html>
